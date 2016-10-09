@@ -3,3 +3,4 @@
  * [Ting SIM Cards](https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki/Ting-SIM-Cards)
  * [CP2102 USB to UART Bridge](https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki/CP2102-USB-to-UART-Bridge)
  * [AT Commands](https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki/AT-Commands)
+ * [Power and the SIM900](https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki/Power-and-the-SIM900)
