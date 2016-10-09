@@ -9,4 +9,4 @@ The [SainSmart SIM900 module](http://www.sainsmart.com/sim900-gprs-gsm-board-qua
 - Connection to SIM card sleeve
 - Reduction of 5V input to levels acceptable levels.
 
-(The Sainsmart module uses a diode in series between the 5V input and the SIM900 to drop the voltage to 4.1V.  This can be confirmed by issuing the AT command "AT+CBC" through the UART connection on the TXD and RXD pins.)
+(The Sainsmart module uses a diode in series between the 5V input and the SIM900 to drop the voltage to 4.1V.  This can be confirmed by issuing the AT command "AT+CBC" through the UART connection on the TXD and RXD pins.  The SIM900 specification calls for 3.2V - 4.8V input, with 4.0V nominal.)
