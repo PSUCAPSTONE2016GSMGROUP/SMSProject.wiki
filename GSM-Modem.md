@@ -2,7 +2,7 @@
 
 The sub-sections of this section of the wiki will contain information about interfacing with the SIM900 module.
 
-The [SainSmart SIM900 module](http://www.sainsmart.com/sim900-gprs-gsm-board-quad-band-module-kit-for-arduino-high-quality-new.html) takes care of some of the external circuitry required for the SIMCOM SIM900 chip to run properly, such as:
+The [SainSmart SIM900 module](http://www.sainsmart.com/sim900-gprs-gsm-board-quad-band-module-kit-for-arduino-high-quality-new.html) takes care of some of the external circuitry required for the SIMCOM SIM900 modem to run properly, such as:
 - Reset Circuitry
 - Breakout of power and UART pins
 - Breakout of antenna SMA connector
