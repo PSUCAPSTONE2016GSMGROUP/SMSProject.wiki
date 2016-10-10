@@ -1,3 +1,5 @@
+This part still under construction...
+
 ## Overview ##
 
 The [Kedsum CP2102 cable](https://www.amazon.com/gp/product/B009T2ZR6W/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1) converts USB to UART, allowing the user to interact with SIM900 module directly from a terminal program.  The Kedsum cable is used to develop and debug the hardware device, but is not a component in the final hardware product.
