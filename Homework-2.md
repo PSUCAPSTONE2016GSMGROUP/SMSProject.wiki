@@ -1,3 +1,6 @@
+_Please download the PDF version of this page from the following link:_
+https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/blob/master/Homework%202.pdf
+
 ## Descriptions of Project Ideas
 
 ### Pedestrian counter with an LED display (1)
