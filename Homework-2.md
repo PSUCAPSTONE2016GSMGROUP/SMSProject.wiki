@@ -55,7 +55,7 @@ After finding the weights of the criterion the data is populated into the weight
 | E (Cost)                 | 0.33    | 0.3          | 0.2       | 0.65      | 0.6       | 0.1       |
 | Score                    |         | 0.41         | 0.32      | 0.75      | 0.5       | 0.11      |
 
-After filling out the table the scores will computed using the following formula: 
+After filling out the table the scores were computed using the following formula: 
 
 score = the sum of (the weight of the criteria * the relative weight of the criteria with respect to the project) 
 
