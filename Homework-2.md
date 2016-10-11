@@ -1,10 +1,10 @@
 ## Descriptions of Project Ideas
 
 ### Pedestrian counter with an LED display (1)
-This device will consist of a motion sensor that will count the number of times people cross a certain point. It will be hooked up to an LED display which will show the number of times the path has been traversed. Every time a person walks by the motion sensor it will send a signal to the micro-controller which will then update the LED screen. In addition to that, the device will have a reset button which will reset the counter allowing the user to easily reuse the device in different locations or to gauge how many times people walk by a certain point in some period of time. 
+This device will consist of a motion sensor that will count the number of times people cross a certain point. It will be hooked up to an LED display which will show the number of times the path has been traversed. Every time a person walks by the motion sensor it will send a signal to the microcontroller which will then update the LED screen. In addition to that, the device will have a reset button which will reset the counter allowing the user to easily reuse the device in different locations or to gauge how many times people walk by a certain point in some period of time. 
 
 ### Parking Spots Counting System (2)
-Above every parking structure, we will have a motion sensor that gets activated when a car parks. After 10 seconds from sensor getting activated we will send the data to a database, and then the display screen will show how many parking spots are available in real time. Input device would be the motion sensor, communication between the sensor database will happen over GSM and the output device would be the monitor that displays how many parking spots available  over all
+Above every parking structure, we will have a motion sensor that gets activated when a car parks. After 10 seconds from the sensor getting activated we will send the data to a database, and then the display screen will show how many parking spots are available in real time. Input device would be the motion sensor, communication between the sensor database will happen over GSM and the output device would be the monitor that displays how many parking spots available over all.
 
 ### SMS door lock/unlock (3)
 The input sensor to this device will be a SIMCOM Sim900 GSM module running on the T-mobile network.  Communication between this module and a microcontroller will occur through a two-wire UART connection. The microcontroller will be able to send and receive SMS text messages, which will control the opening/closing of an electric door strike (Output).
@@ -29,7 +29,7 @@ D. Versatility: the number of uses that the product has.
 
 E. Cost: The amount of money it will cost to produce one unit. The cheaper the product is to make the more desirable it is. 
 
-Before being able to use these criterion in a decision matrix they had to be assigned weights. The following method was employed to assign them these weights.The criterion were organized in a square matrix like the one shown below and were compared one to one. Each cell in the matrix corresponds to a comparison of a pair of items and contains the item that is considered the most important of the pair. If the criterion being compared are of equal importance both of the criterion are placed in the cell. After the whole matrix is filled out (aside from the redundant cells which make the same comparisons another cells in the matrix) the number of occurrences of each criterion is counted. The number is then totaled and the following formula is used to find the weight of each of the criterion: 
+Before being able to use these criterion in a decision matrix they had to be assigned weights. The following method was employed to assign them these weights. The criterion were organized in a square matrix like the one shown below and were compared one to one. Each cell in the matrix corresponds to a comparison of a pair of items and contains the item that is considered the most important of the pair. If the criterion being compared are of equal importance both of the criterion are placed in the cell. After the whole matrix is filled out (aside from the redundant cells which make the same comparisons as other cells in the matrix) the number of occurrences of each criteria is counted. The number is then totaled and the following formula is used to find the weight of each of the criteria:
 
 weight = number of occurrences / total number of occurrences of all the criterion 
  
@@ -37,23 +37,23 @@ weight = number of occurrences / total number of occurrences of all the criterio
 | Criteria | A | B |  C | D |  E | Weight |
 |:--------:|:-:|:-:|:--:|:-:|:--:|:------:|
 |     A    |   | B |  C | A |  E |  0.08  |
-|     B    |   |   | BC | B | BE |  0.33  |
-|     C    |   |   |    | C | CE |  0.25  |
-|     D    |   |   |    |   |  E |  0.01  |
-|     E    |   |   |    |   |    |  0.33  |
+|     B    |   |   | BC | B | BE |  0.30  |
+|     C    |   |   |    | C | CE |  0.30  |
+|     D    |   |   |    |   |  E |  0.02  |
+|     E    |   |   |    |   |    |  0.30  |
 
-After finding the weights of the criterion the data is populated into the weights column of the table below. The relative weights of each of the criterion with respect to the project idea is then filled in the appropriate cells. The rule for filling out each of the criterion is if the project fits well with the desired criterion than it should have a value closer to 1 than 0. Otherwise it should have a value closer to 0 than 1. For example if a project will cost a lot of money than it should have a value closer to 0 because the criteria requires that the product be inexpensive. 
+After finding the weights of the criterion the data is populated into the weights column of the table below. The relative weights of each of the criterion with respect to the project idea is then filled in the appropriate cells. The rule for filling out each of the criterion is if the project fits well with the desired criteria than it should have a value closer to 1 than 0. Otherwise it should have a value closer to 0 than 1. For example if a project will cost a lot of money than it should have a value closer to 0 because the criteria requires that the product be inexpensive.
 
 
 | Selection Criteria       | Weights | Alternatives |           |           |           |           |
 |--------------------------|---------|--------------|-----------|-----------|-----------|-----------|
 |                          |         | Project 1    | Project 2 | Project 3 | Project 4 | Project 5 |
 | A (Technical complexity) | 0.08    | 0.6          | 0.3       | 0.7       | 0.5       | 0.1       |
-| B ( Match to Team Skill) | 0.33    | 0.4          | 0.4       | 0.9       | 0.4       | 0.1       |
-| C (Development  Time)    | 0.25    | 0.5          | 0.4       | 0.7       | 0.5       | 0.1       |
-| D (Versatility)          | 0.01    | 0.6          | 0.2       | 0.9       | 0.2       | 1         |
-| E (Cost)                 | 0.33    | 0.3          | 0.2       | 0.65      | 0.6       | 0.1       |
-| Score                    |         | 0.41         | 0.32      | 0.75      | 0.5       | 0.11      |
+| B ( Match to Team Skill) | 0.30    | 0.4          | 0.4       | 0.9       | 0.4       | 0.1       |
+| C (Development  Time)    | 0.30    | 0.5          | 0.4       | 0.7       | 0.5       | 0.1       |
+| D (Versatility)          | 0.02    | 0.6          | 0.2       | 0.9       | 0.2       | 1         |
+| E (Cost)                 | 0.30    | 0.3          | 0.2       | 0.65      | 0.6       | 0.1       |
+| Score                    |         | 0.53         | 0.36      | 0.91      | 0.53      | 0.3       |
 
 After filling out the table the scores were computed using the following formula: 
 
