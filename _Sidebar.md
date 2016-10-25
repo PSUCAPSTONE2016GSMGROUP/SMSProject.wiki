@@ -1,5 +1,5 @@
 * [Home](https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki)
-* [Homework 2] (https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki/Homework-2)
+* [Homework] (https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki/Homework)
 * [GSM Modem](https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki/GSM-Modem)
  * [Ting SIM Cards](https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki/Ting-SIM-Cards)
  * [CP2102 USB to UART Bridge](https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki/CP2102-USB-to-UART-Bridge)
