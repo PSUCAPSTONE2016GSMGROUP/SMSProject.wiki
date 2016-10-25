@@ -1,6 +1,6 @@
 # List of Project Documentation #
 
 * [Homework 2: Project Proposal PDF] (https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/blob/master/Homework/Homework%202.pdf)
-* [Homework 3: Requirements] (https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/blob/master/Homework/Homework%203%20Requirements%20Document.docx)
+* [Homework 3: Requirements PDF] (https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/blob/master/Homework/Homework%203%20Requirements%20Document.pdf)
 
 
