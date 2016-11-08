@@ -2,5 +2,7 @@
 
 * [Homework 2: Project Proposal PDF] (https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/blob/master/Homework/Homework%202.pdf)
 * [Homework 3: Requirements PDF] (https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/blob/master/Homework/Homework%203%20Requirements%20Document.pdf)
+* [Homework 4: Project Schedule] 
+(https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/blob/master/Homework/ProjectScheduleV1.mpp)
 
 
