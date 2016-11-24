@@ -6,6 +6,8 @@
 (https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/blob/master/Homework/ProjectScheduleV1.mpp)
 * [Homework 5: System Design/Modeling] 
 (https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/blob/master/Homework/HW%205.pdf)
+* [Homework 6: Test Plan]
+(https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/blob/master/Homework/HW6TestPlan.pdf)
 
 
 
