@@ -1,7 +1,7 @@
 # Welcome T03: GSM Door Lock Controller Wiki! #
 
-**Welcome to the ECE 411 wiki for team 3! (T03)**
-Electrical Engineering Practicum Project at Portland State University
+**Welcome to the ECE 411 wiki for team 3! (T03)**     
+Electrical Engineering Practicum Project at Portland State University    
 Fall 2016
 
 **Group Members:** Zaher Ayyach, Rabie Ayyach, Adam Motola, TUna Poanessa, Tsegaslase Mebrahtu 
