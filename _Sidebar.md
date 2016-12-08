@@ -1,7 +1,7 @@
 * [Project Home](https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki)
 * [Project Documentation] (https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki/Homework)
 * [Schematic and Layout Design] (https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki/Design)
-* [Code] (https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/blob/master/GPRS_SMSread2.0.ino)
+* [Code] (https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki/Code-Archive)
 * [Bill of Materials] (https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki/Bill-of-Materials)
 * [GSM Modem Reference](https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki/GSM-Modem)
  * [Ting SIM Cards](https://github.com/PSUCAPSTONE2016GSMGROUP/SMSProject/wiki/Ting-SIM-Cards)
